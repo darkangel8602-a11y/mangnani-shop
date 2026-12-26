@@ -91,8 +91,14 @@ def validate(data: dict) -> list[dict]:
         badge = raw["badge"]
         if not isinstance(badge, dict) or not badge.get("text") or badge.get("theme") not in themes:
             fail(f"NO.{no:02d}의 badge.text/badge.theme을 확인하세요.")
-        if not str(raw["url"]).startswith("https://link.coupang.com/a/"):
-            fail(f"NO.{no:02d}의 url이 쿠팡 파트너스 단축 링크가 아닙니다: {raw['url']}")
+        url_str = str(raw["url"])
+        is_short = url_str.startswith("https://link.coupang.com/a/")
+        is_affsdp = (
+            url_str.startswith("https://link.coupang.com/re/AFFSDP?")
+            and "lptag=AF8647147" in url_str
+        )
+        if not (is_short or is_affsdp):
+            fail(f"NO.{no:02d}의 url이 쿠팡 파트너스 링크가 아닙니다: {raw['url']}")
         image_rel = str(raw["image"]).removeprefix("./")
         if not (ROOT / image_rel).is_file():
             fail(f"NO.{no:02d}의 이미지 파일이 없습니다: {image_rel}")
