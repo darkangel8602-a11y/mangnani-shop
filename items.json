@@ -1,0 +1,137 @@
+{
+  "site": {
+    "name": "망나니의 샵장",
+    "title": "망나니의 샵장 | 매일 추천템 모음",
+    "description": "매일 올린 추천템, 번호로 바로 찾아가세요. 망나니의 샵장 상품 링크 모음",
+    "sub": "매일 올린 추천템, 번호로 바로 찾아가세요",
+    "url": "https://darkangel8602-a11y.github.io/mangnani-shop/",
+    "heroBadge": "추천템 모음"
+  },
+  "badgeThemes": {
+    "rose":   { "color": "#d63058", "bg": "#ffeaee" },
+    "pink":   { "color": "#d63058", "bg": "#ffe8f0" },
+    "violet": { "color": "#7c3ad6", "bg": "#f2e8ff" },
+    "sky":    { "color": "#1476c6", "bg": "#e4f4ff" },
+    "amber":  { "color": "#c47000", "bg": "#fff4d6" },
+    "mint":   { "color": "#18864c", "bg": "#e8f6ec" },
+    "green":  { "color": "#128054", "bg": "#e2f6ee" },
+    "indigo": { "color": "#4056cc", "bg": "#e8eeff" }
+  },
+  "categories": [
+    { "key": "all",     "label": "전체",      "dot": null },
+    { "key": "life",    "label": "생활·겨울", "dot": "#e86a17" },
+    { "key": "tech",    "label": "가전·디지털", "dot": "#5560e8" },
+    { "key": "kitchen", "label": "주방",      "dot": "#0a9d74" },
+    { "key": "beauty",  "label": "뷰티",      "dot": "#e64980" }
+  ],
+  "items": [
+    {
+      "no": 9,
+      "name": "아텍스 실리콘 외풍차단 문풍지 테이프 반투명 45mm×5m",
+      "category": "life",
+      "published": "2026-12-26",
+      "badge": { "text": "★ 후기 7천+", "theme": "rose" },
+      "description": "겨울 외풍 싹 막는 반투명 테이프!",
+      "url": "https://link.coupang.com/a/jMtCMRnEE8",
+      "image": "./assets/no09_munpungji.jpg",
+      "imageAlt": "아텍스 실리콘 외풍차단 문풍지 테이프 반투명 45mm×5m",
+      "search": "아텍스 실리콘 외풍차단 문풍지 테이프 반투명 생활 겨울"
+    },
+    {
+      "no": 8,
+      "name": "로보락 Qrevo Curv 2 Flow 로봇청소기 (EWFD53HRR, 화이트)",
+      "category": "tech",
+      "published": "2026-12-25",
+      "badge": { "text": "★ 연말 추천 픽", "theme": "violet" },
+      "description": "우리집 똑똑한 올인원 청소부!",
+      "url": "https://link.coupang.com/a/jLW5l7MnZt",
+      "image": "./assets/roborock.png",
+      "imageAlt": "로보락 Qrevo Curv 2 Flow 로봇청소기 화이트",
+      "search": "로보락 qrevo curv 로봇청소기 가전 디지털"
+    },
+    {
+      "no": 7,
+      "name": "한일의료기 카본 열선 탄소 전기방석 45×45cm 1인용",
+      "category": "life",
+      "published": "2026-12-25",
+      "badge": { "text": "★ 한파 필수템", "theme": "sky" },
+      "description": "시린 의자에 딱, 포근한 온열!",
+      "url": "https://link.coupang.com/a/jKQhR9ykfY",
+      "image": "./assets/no07_cushion.jpg",
+      "imageAlt": "한일의료기 카본 열선 탄소 전기방석 45×45cm 1인용",
+      "search": "한일의료기 카본 열선 탄소 전기방석 생활 겨울"
+    },
+    {
+      "no": 6,
+      "name": "세타필 모이스춰라이징 로션 591ml",
+      "category": "beauty",
+      "published": "2026-12-24",
+      "badge": { "text": "★ 뷰티 1위", "theme": "pink" },
+      "description": "겨울철 건조한 피부 보습 끝!",
+      "url": "https://link.coupang.com/a/jEfCa1P5kO",
+      "image": "./assets/q02.jpg",
+      "imageAlt": "세타필 모이스춰라이징 로션",
+      "search": "세타필 모이스춰라이징 로션 뷰티"
+    },
+    {
+      "no": 5,
+      "name": "센카 퍼펙트 휩 프레시 클렌징 폼 100g×3개",
+      "category": "beauty",
+      "published": "2026-12-23",
+      "badge": { "text": "★ 오늘의 특가템", "theme": "amber" },
+      "description": "쫀쫀 거품으로 뽀득한 세안!",
+      "url": "https://link.coupang.com/a/jHJh1gBEbI",
+      "image": "./assets/today.jpg",
+      "imageAlt": "센카 퍼펙트 휩 프레시 클렌징 폼 100g 3개",
+      "search": "센카 퍼펙트 휩 프레시 클렌징 폼 뷰티"
+    },
+    {
+      "no": 4,
+      "name": "하루온 군인핫팩 포켓용 대용량 핫팩 160g",
+      "category": "life",
+      "published": "2026-12-23",
+      "badge": { "text": "★ 대용량 30개입", "theme": "mint" },
+      "description": "한파에도 오래가는 든든한 주머니 난로!",
+      "url": "https://link.coupang.com/a/jEfFjD8xBk",
+      "image": "./assets/q05.jpg",
+      "imageAlt": "하루온 군인핫팩 포켓용 대용량 핫팩 160g",
+      "search": "하루온 군인핫팩 포켓용 대용량 핫팩 생활 겨울"
+    },
+    {
+      "no": 3,
+      "name": "필립스 보풀제거기",
+      "category": "tech",
+      "published": "2026-12-22",
+      "badge": { "text": "★ 가전 1위", "theme": "rose" },
+      "description": "헌 니트도 새 옷처럼 깔끔하게!",
+      "url": "https://link.coupang.com/a/jEfyM1Wna8",
+      "image": "./assets/q01.jpg",
+      "imageAlt": "필립스 보풀제거기",
+      "search": "필립스 보풀제거기 가전 디지털"
+    },
+    {
+      "no": 2,
+      "name": "홈플래닛 스테인레스 디지털 백라이팅 주방저울 1kg",
+      "category": "kitchen",
+      "published": "2026-12-21",
+      "badge": { "text": "★ 주방 1위", "theme": "green" },
+      "description": "베이킹·식단 계량 필수템!",
+      "url": "https://link.coupang.com/a/jEfEdK1OUe",
+      "image": "./assets/q04.jpg",
+      "imageAlt": "홈플래닛 스테인레스 디지털 백라이팅 주방저울 1kg",
+      "search": "홈플래닛 스테인레스 디지털 백라이팅 주방저울 주방"
+    },
+    {
+      "no": 1,
+      "name": "샤오미 레드미 버즈 6 플레이",
+      "category": "tech",
+      "published": "2026-12-20",
+      "badge": { "text": "★ 가성비 입문템", "theme": "indigo" },
+      "description": "부담 없이 쓰는 가성비 이어폰!",
+      "url": "https://link.coupang.com/a/jDh7N2EwW4",
+      "image": "./assets/no01_buds.jpg",
+      "imageAlt": "샤오미 레드미 버즈 6 플레이",
+      "search": "샤오미 레드미 버즈 6 플레이 이어폰 가전 디지털"
+    }
+  ]
+}
