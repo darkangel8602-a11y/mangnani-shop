@@ -77,9 +77,10 @@
       h1 .accent{color:#e64980}
       .sub{margin:10px 0 0;font-size:16px;font-weight:600;color:#5a5470;letter-spacing:-.02em}
       .notice{
-        margin:20px auto 0;max-width:520px;padding:11px 16px;
-        background:rgba(255,255,255,.66);border:1px solid rgba(255,255,255,.85);
-        border-radius:14px;font-size:12.5px;line-height:1.55;color:#6f6a80;font-weight:500;
+        margin:12px auto 0;max-width:460px;padding:0;
+        background:none;border:0;border-radius:0;
+        font-size:11px;line-height:1.5;color:#666c7a;font-weight:500;letter-spacing:-.01em;
+        word-break:keep-all;text-wrap:balance;
       }
 
       /* ---------- Search & filters ---------- */
@@ -156,9 +157,9 @@
         font-size:15px;font-weight:800;letter-spacing:.02em;color:var(--c);
         background:var(--cbg);border:1.5px solid var(--csoft);
         padding:4px 11px;border-radius:999px;line-height:1.35;
-        font-variant-numeric:tabular-nums;
+        font-variant-numeric:tabular-nums;white-space:nowrap;
       }
-      .tag{font-size:12px;font-weight:700;color:var(--sub);background:#f4f1fa;padding:4px 9px;border-radius:999px;line-height:1.35}
+      .tag{font-size:12px;font-weight:700;color:var(--sub);background:#f4f1fa;padding:4px 9px;border-radius:999px;line-height:1.35;white-space:nowrap}
       .badge{
         font-size:12px;font-weight:800;letter-spacing:-.01em;line-height:1.35;white-space:nowrap;
         padding:4px 9px;border-radius:999px;
@@ -205,21 +206,36 @@
       }
       footer .shop{font-family:"Jua",sans-serif;font-size:16px;color:var(--sub);display:block;margin-bottom:6px}
 
+      @media (max-width:480px){
+        .tabs{flex-wrap:nowrap;justify-content:space-between;gap:6px;margin-top:10px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
+        .tabs::-webkit-scrollbar{display:none}
+        .tab{flex:0 0 auto;font-size:13px;padding:9px 10px;gap:4px;white-space:nowrap}
+        .tab .dot{width:6px;height:6px}
+      }
       @media (max-width:430px){
-        .hero{padding:36px 18px 22px}
-        h1{font-size:46px}
-        .sub{font-size:15px}
+        .hero{padding:22px 18px 16px}
+        h1{margin-top:10px;font-size:46px}
+        .sub{margin-top:6px;font-size:15px}
+        .notice{margin-top:10px;font-size:10.5px}
+        .controls{padding:10px 16px 10px}
+        .search{height:48px}
+        .count{margin:10px 2px 0}
+        ol{margin-top:12px}
         .card{gap:13px;padding:15px;border-radius:22px}
         .thumb{flex-basis:92px;width:92px;height:92px;border-radius:16px}
         .thumb.icon svg{width:50px;height:50px}
         .name{font-size:16.5px}
         .meta{flex-wrap:wrap;row-gap:5px}
-        .no{font-size:13.5px;padding:3px 9px;white-space:nowrap}
-        .tag{font-size:11.5px;padding:3px 8px;white-space:nowrap}
+        .no{font-size:13.5px;padding:3px 9px}
+        .tag{font-size:11.5px;padding:3px 8px}
         .badge{font-size:11.5px;padding:3px 8px}
         .cta{font-size:13.5px;padding:9px 14px}
         .price-check{font-size:12.5px}
-        .tab{font-size:14px;padding:8px 14px}
+      }
+      @media (max-width:374px){
+        .tabs{gap:4px}
+        .tab{font-size:12px;padding:8px 8px;gap:3px}
+        .tab .dot{width:5px;height:5px}
       }
       @media (max-width:350px){
         .thumb{flex-basis:78px;width:78px;height:78px}
