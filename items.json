@@ -26,6 +26,18 @@
   ],
   "items": [
     {
+      "no": 11,
+      "name": "스코라 물흡수 결로 곰팡이방지 테이프 5cm×5m 2개",
+      "category": "life",
+      "published": "2026-12-28",
+      "badge": { "text": "★ 겨울 결로 필수템", "theme": "sky" },
+      "description": "창틀에 붙여 두면 결로 물기 끝!",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF8647147&pageKey=8366391958&itemId=91170690070",
+      "image": "./assets/no11_condensation.jpg",
+      "imageAlt": "스코라 물흡수 결로 곰팡이방지 테이프 5cm×5m 2개",
+      "search": "스코라 물흡수 결로 곰팡이방지 테이프 생활 겨울"
+    },
+    {
       "no": 10,
       "name": "홈스타 뿌리는 곰팡이 싹 후로랄향 세정제 750ml×3개",
       "category": "life",
